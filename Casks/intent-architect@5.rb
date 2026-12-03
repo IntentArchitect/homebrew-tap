@@ -1,8 +1,8 @@
 cask "intent-architect@5" do
-  version "5.4.5"
-  sha256 "adc1167675cdaa5b6d72b2b12a4ba82a070a1946c12629b904ed4c9051ca9af9"
+  version "5.4.6"
+  sha256 "b7d41aa05d3067889696c1e5d147d7f5c1808bfb2319c48645fd7d562a156cd1"
 
-  url "https://cdn.intentarchitect.com/client/v5/Intent%20Architect%20v5-5.4.5-universal.dmg"
+  url "https://cdn.intentarchitect.com/client/v5/Intent%20Architect%20v5-5.4.6-universal.dmg"
   name "Intent Architect v5"
   desc "Software architecture and code generation tool"
   homepage "https://intentarchitect.com/"
